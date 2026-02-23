@@ -27,7 +27,7 @@ A selection of my work is available on **Google Scholar**, including research in
 ## 🧠 Tech Stack
 
 - **Languages**: Python  
-- **Frameworks**: TensorFlow, Flask, Django  
+- **Frameworks**: TensorFlow, Flask, Django, srsRAN  
 - **Domains**: Machine Learning, Deep Learning, AI for Networking
 
 ---
