@@ -28,7 +28,7 @@ A selection of my work is available on **Google Scholar**, including research in
 
 - **Languages**: Python  
 - **Frameworks**: TensorFlow, Flask, Django, srsRAN  
-- **Domains**: Machine Learning, Deep Learning, AI for Networking
+- **Domains**: Open RAN, 5G/6G, Machine Learning, Deep Learning, AI for Networking
 
 ---
 
