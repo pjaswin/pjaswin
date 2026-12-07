@@ -19,6 +19,3 @@ I am a researcher at the Chair of Robotics at TU Dresden, currently focusing on 
 
 My research publications are available on [Google Scholar](https://scholar.google.com/citations?user=HT0x_xYAAAAJ&hl=en).
 
----
-
-*Beyond research, a football enthusiast and lifelong Manchester United supporter.*
